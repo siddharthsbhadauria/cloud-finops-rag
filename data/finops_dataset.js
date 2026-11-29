@@ -1,22 +1,22 @@
 window.FINOPS_DATA = {
-  "generated_at": "2026-11-28T12:39:38Z",
+  "generated_at": "2026-11-29T12:54:37Z",
   "total_models_tracked": 60,
   "providers": [
-    "Qwen / Alibaba",
-    "Anthropic / AWS",
-    "Meta AI",
-    "DeepSeek API",
+    "Mistral AI",
     "xAI / Grok",
-    "Google / GCP",
+    "Meta AI",
     "OpenAI / Azure",
-    "Mistral AI"
+    "DeepSeek API",
+    "Anthropic / AWS",
+    "Qwen / Alibaba",
+    "Google / GCP"
   ],
   "summary": {
-    "timestamp": "2026-11-28 12:39 UTC",
+    "timestamp": "2026-11-29 12:54 UTC",
     "best_efficiency": "Qwen3.7 Flash",
     "lowest_cost": "Qwen3.7 Flash",
     "top_frontier": "Claude Fable 5.1",
-    "markdown_brief": "### Daily LLM price summary\n*2026-11-28 12:39 UTC*\n\n1. **Best value**: Qwen3.7 Flash (Qwen / Alibaba), value score 1609.09 (MMLU 88.5 at $0.055 per 1M tokens).\n2. **Cheapest**: Qwen3.7 Flash (Qwen / Alibaba) at $0.055 per 1M blended tokens.\n3. **Highest MMLU**: Claude Fable 5.1 at 96.8."
+    "markdown_brief": "### Daily LLM price summary\n*2026-11-29 12:54 UTC*\n\n1. **Best value**: Qwen3.7 Flash (Qwen / Alibaba), value score 1609.09 (MMLU 88.5 at $0.055 per 1M tokens).\n2. **Cheapest**: Qwen3.7 Flash (Qwen / Alibaba) at $0.055 per 1M blended tokens.\n3. **Highest MMLU**: Claude Fable 5.1 at 96.8."
   },
   "models": [
     {
