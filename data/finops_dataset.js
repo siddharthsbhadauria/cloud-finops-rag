@@ -1,22 +1,22 @@
 window.FINOPS_DATA = {
-  "generated_at": "2026-11-30T14:51:29Z",
+  "generated_at": "2026-12-01T22:10:25Z",
   "total_models_tracked": 60,
   "providers": [
-    "Mistral AI",
-    "Qwen / Alibaba",
     "Meta AI",
-    "Google / GCP",
-    "xAI / Grok",
-    "Anthropic / AWS",
+    "DeepSeek API",
     "OpenAI / Azure",
-    "DeepSeek API"
+    "Qwen / Alibaba",
+    "Mistral AI",
+    "Anthropic / AWS",
+    "xAI / Grok",
+    "Google / GCP"
   ],
   "summary": {
-    "timestamp": "2026-11-30 14:51 UTC",
+    "timestamp": "2026-12-01 22:10 UTC",
     "best_efficiency": "Qwen3.7 Flash",
     "lowest_cost": "Qwen3.7 Flash",
     "top_frontier": "Claude Fable 5.1",
-    "markdown_brief": "### Daily LLM price summary\n*2026-11-30 14:51 UTC*\n\n1. **Best value**: Qwen3.7 Flash (Qwen / Alibaba), value score 1609.09 (MMLU 88.5 at $0.055 per 1M tokens).\n2. **Cheapest**: Qwen3.7 Flash (Qwen / Alibaba) at $0.055 per 1M blended tokens.\n3. **Highest MMLU**: Claude Fable 5.1 at 96.8."
+    "markdown_brief": "### Daily LLM price summary\n*2026-12-01 22:10 UTC*\n\n1. **Best value**: Qwen3.7 Flash (Qwen / Alibaba), value score 1609.09 (MMLU 88.5 at $0.055 per 1M tokens).\n2. **Cheapest**: Qwen3.7 Flash (Qwen / Alibaba) at $0.055 per 1M blended tokens.\n3. **Highest MMLU**: Claude Fable 5.1 at 96.8."
   },
   "models": [
     {
@@ -34,6 +34,22 @@ window.FINOPS_DATA = {
       "tokens_per_dollar": 18181818,
       "efficiency_score": 1609.09,
       "tokens_per_dollar_formatted": "18,181,818"
+    },
+    {
+      "provider": "DeepSeek API",
+      "model": "DeepSeek V4.1 Flash 1017",
+      "input_cost_per_1m": 0.02,
+      "output_cost_per_1m": 0.2,
+      "context_window": 1048576,
+      "region": "global",
+      "mmlu_score": 92.5,
+      "arena_elo": 1345,
+      "avg_throughput_tps": 90.0,
+      "category": "Next-Gen Open Reasoning",
+      "blended_cost_per_1m": 0.065,
+      "tokens_per_dollar": 15384615,
+      "efficiency_score": 1423.08,
+      "tokens_per_dollar_formatted": "15,384,615"
     },
     {
       "provider": "DeepSeek API",
@@ -66,38 +82,6 @@ window.FINOPS_DATA = {
       "tokens_per_dollar": 9832841,
       "efficiency_score": 889.87,
       "tokens_per_dollar_formatted": "9,832,841"
-    },
-    {
-      "provider": "Mistral AI",
-      "model": "Ministral 3 3B 2512",
-      "input_cost_per_1m": 0.1,
-      "output_cost_per_1m": 0.1,
-      "context_window": 131072,
-      "region": "global",
-      "mmlu_score": 74.6,
-      "arena_elo": 1254,
-      "avg_throughput_tps": 85.0,
-      "category": "API AI Model",
-      "blended_cost_per_1m": 0.1,
-      "tokens_per_dollar": 10000000,
-      "efficiency_score": 746.0,
-      "tokens_per_dollar_formatted": "10,000,000"
-    },
-    {
-      "provider": "Mistral AI",
-      "model": "Mistral Small 3.2 24B",
-      "input_cost_per_1m": 0.075,
-      "output_cost_per_1m": 0.2,
-      "context_window": 256000,
-      "region": "global",
-      "mmlu_score": 77.1,
-      "arena_elo": 1257,
-      "avg_throughput_tps": 85.0,
-      "category": "API AI Model",
-      "blended_cost_per_1m": 0.1062,
-      "tokens_per_dollar": 9416195,
-      "efficiency_score": 725.99,
-      "tokens_per_dollar_formatted": "9,416,195"
     },
     {
       "provider": "Meta AI",
@@ -148,22 +132,6 @@ window.FINOPS_DATA = {
       "tokens_per_dollar_formatted": "6,666,666"
     },
     {
-      "provider": "Mistral AI",
-      "model": "Ministral 3 8B 2512",
-      "input_cost_per_1m": 0.15,
-      "output_cost_per_1m": 0.15,
-      "context_window": 262144,
-      "region": "global",
-      "mmlu_score": 77.2,
-      "arena_elo": 1257,
-      "avg_throughput_tps": 85.0,
-      "category": "API AI Model",
-      "blended_cost_per_1m": 0.15,
-      "tokens_per_dollar": 6666666,
-      "efficiency_score": 514.67,
-      "tokens_per_dollar_formatted": "6,666,666"
-    },
-    {
       "provider": "DeepSeek API",
       "model": "DeepSeek V4.1 Flash",
       "input_cost_per_1m": 0.051,
@@ -178,6 +146,22 @@ window.FINOPS_DATA = {
       "tokens_per_dollar": 5555555,
       "efficiency_score": 513.89,
       "tokens_per_dollar_formatted": "5,555,555"
+    },
+    {
+      "provider": "Google / GCP",
+      "model": "Gemini 2.5 Flash Lite",
+      "input_cost_per_1m": 0.1,
+      "output_cost_per_1m": 0.4,
+      "context_window": 1048576,
+      "region": "global",
+      "mmlu_score": 80.0,
+      "arena_elo": 1260,
+      "avg_throughput_tps": 85.0,
+      "category": "API AI Model",
+      "blended_cost_per_1m": 0.175,
+      "tokens_per_dollar": 5714285,
+      "efficiency_score": 457.14,
+      "tokens_per_dollar_formatted": "5,714,285"
     },
     {
       "provider": "Qwen / Alibaba",
@@ -226,22 +210,6 @@ window.FINOPS_DATA = {
       "tokens_per_dollar": 4347826,
       "efficiency_score": 381.74,
       "tokens_per_dollar_formatted": "4,347,826"
-    },
-    {
-      "provider": "DeepSeek API",
-      "model": "DeepSeek V4.1 Flash 1017",
-      "input_cost_per_1m": 0.15,
-      "output_cost_per_1m": 0.6,
-      "context_window": 1048576,
-      "region": "global",
-      "mmlu_score": 92.5,
-      "arena_elo": 1345,
-      "avg_throughput_tps": 90.0,
-      "category": "Next-Gen Open Reasoning",
-      "blended_cost_per_1m": 0.2625,
-      "tokens_per_dollar": 3809523,
-      "efficiency_score": 352.38,
-      "tokens_per_dollar_formatted": "3,809,523"
     },
     {
       "provider": "Mistral AI",
@@ -422,18 +390,18 @@ window.FINOPS_DATA = {
     {
       "provider": "DeepSeek API",
       "model": "DeepSeek V4 Pro 0423",
-      "input_cost_per_1m": 0.8232,
-      "output_cost_per_1m": 1.5393,
+      "input_cost_per_1m": 0.7556,
+      "output_cost_per_1m": 1.5016,
       "context_window": 1048576,
       "region": "global",
       "mmlu_score": 93.2,
       "arena_elo": 1355,
       "avg_throughput_tps": 90.0,
       "category": "Next-Gen Open Reasoning Leader",
-      "blended_cost_per_1m": 1.0022,
-      "tokens_per_dollar": 997804,
-      "efficiency_score": 93.0,
-      "tokens_per_dollar_formatted": "997,804"
+      "blended_cost_per_1m": 0.9421,
+      "tokens_per_dollar": 1061458,
+      "efficiency_score": 98.93,
+      "tokens_per_dollar_formatted": "1,061,458"
     },
     {
       "provider": "Mistral AI",
@@ -452,20 +420,36 @@ window.FINOPS_DATA = {
       "tokens_per_dollar_formatted": "952,380"
     },
     {
+      "provider": "Google / GCP",
+      "model": "Nano Banana (Gemini 2.5 Flash Image)",
+      "input_cost_per_1m": 0.3,
+      "output_cost_per_1m": 2.5,
+      "context_window": 32768,
+      "region": "global",
+      "mmlu_score": 72.7,
+      "arena_elo": 1252,
+      "avg_throughput_tps": 85.0,
+      "category": "API AI Model",
+      "blended_cost_per_1m": 0.85,
+      "tokens_per_dollar": 1176470,
+      "efficiency_score": 85.53,
+      "tokens_per_dollar_formatted": "1,176,470"
+    },
+    {
       "provider": "DeepSeek API",
       "model": "DeepSeek V4 Pro 0813",
-      "input_cost_per_1m": 0.0999,
-      "output_cost_per_1m": 5.0,
+      "input_cost_per_1m": 0.111,
+      "output_cost_per_1m": 4.3,
       "context_window": 1048576,
       "region": "global",
       "mmlu_score": 93.2,
       "arena_elo": 1355,
       "avg_throughput_tps": 90.0,
       "category": "Next-Gen Open Reasoning Leader",
-      "blended_cost_per_1m": 1.3249,
-      "tokens_per_dollar": 754773,
-      "efficiency_score": 70.34,
-      "tokens_per_dollar_formatted": "754,773"
+      "blended_cost_per_1m": 1.1583,
+      "tokens_per_dollar": 863334,
+      "efficiency_score": 80.46,
+      "tokens_per_dollar_formatted": "863,334"
     },
     {
       "provider": "Google / GCP",
@@ -708,22 +692,6 @@ window.FINOPS_DATA = {
       "tokens_per_dollar_formatted": "333,333"
     },
     {
-      "provider": "Mistral AI",
-      "model": "Mistral Large 2407",
-      "input_cost_per_1m": 2.0,
-      "output_cost_per_1m": 6.0,
-      "context_window": 131072,
-      "region": "global",
-      "mmlu_score": 84.6,
-      "arena_elo": 1334,
-      "avg_throughput_tps": 85.0,
-      "category": "API AI Model",
-      "blended_cost_per_1m": 3.0,
-      "tokens_per_dollar": 333333,
-      "efficiency_score": 28.2,
-      "tokens_per_dollar_formatted": "333,333"
-    },
-    {
       "provider": "Google / GCP",
       "model": "Gemini 3.5 Flash",
       "input_cost_per_1m": 1.5,
@@ -738,6 +706,22 @@ window.FINOPS_DATA = {
       "tokens_per_dollar": 296296,
       "efficiency_score": 27.26,
       "tokens_per_dollar_formatted": "296,296"
+    },
+    {
+      "provider": "Google / GCP",
+      "model": "Gemini Hydrogen Latest",
+      "input_cost_per_1m": 1.5,
+      "output_cost_per_1m": 7.5,
+      "context_window": 1048576,
+      "region": "global",
+      "mmlu_score": 80.0,
+      "arena_elo": 1260,
+      "avg_throughput_tps": 85.0,
+      "category": "API AI Model",
+      "blended_cost_per_1m": 3.0,
+      "tokens_per_dollar": 333333,
+      "efficiency_score": 26.67,
+      "tokens_per_dollar_formatted": "333,333"
     },
     {
       "provider": "Anthropic / AWS",
@@ -770,6 +754,22 @@ window.FINOPS_DATA = {
       "tokens_per_dollar": 250000,
       "efficiency_score": 23.45,
       "tokens_per_dollar_formatted": "250,000"
+    },
+    {
+      "provider": "Google / GCP",
+      "model": "Gemini 2.5 Pro Preview 06-05",
+      "input_cost_per_1m": 1.25,
+      "output_cost_per_1m": 10.0,
+      "context_window": 1048576,
+      "region": "global",
+      "mmlu_score": 80.0,
+      "arena_elo": 1260,
+      "avg_throughput_tps": 85.0,
+      "category": "API AI Model",
+      "blended_cost_per_1m": 3.4375,
+      "tokens_per_dollar": 290909,
+      "efficiency_score": 23.27,
+      "tokens_per_dollar_formatted": "290,909"
     },
     {
       "provider": "OpenAI / Azure",
@@ -868,38 +868,6 @@ window.FINOPS_DATA = {
       "tokens_per_dollar_formatted": "125,000"
     },
     {
-      "provider": "OpenAI / Azure",
-      "model": "GPT-5.6 Sol",
-      "input_cost_per_1m": 4.0,
-      "output_cost_per_1m": 20.0,
-      "context_window": 1050000,
-      "region": "global",
-      "mmlu_score": 93.6,
-      "arena_elo": 1365,
-      "avg_throughput_tps": 90.0,
-      "category": "Frontier Reasoning",
-      "blended_cost_per_1m": 8.0,
-      "tokens_per_dollar": 125000,
-      "efficiency_score": 11.7,
-      "tokens_per_dollar_formatted": "125,000"
-    },
-    {
-      "provider": "OpenAI / Azure",
-      "model": "GPT-5.6 Sol Pro",
-      "input_cost_per_1m": 4.0,
-      "output_cost_per_1m": 20.0,
-      "context_window": 1050000,
-      "region": "global",
-      "mmlu_score": 93.6,
-      "arena_elo": 1365,
-      "avg_throughput_tps": 90.0,
-      "category": "Frontier Reasoning",
-      "blended_cost_per_1m": 8.0,
-      "tokens_per_dollar": 125000,
-      "efficiency_score": 11.7,
-      "tokens_per_dollar_formatted": "125,000"
-    },
-    {
       "provider": "Anthropic / AWS",
       "model": "Claude Opus 5",
       "input_cost_per_1m": 5.0,
@@ -914,6 +882,38 @@ window.FINOPS_DATA = {
       "tokens_per_dollar": 100000,
       "efficiency_score": 9.55,
       "tokens_per_dollar_formatted": "100,000"
+    },
+    {
+      "provider": "OpenAI / Azure",
+      "model": "GPT-5.6 Sol",
+      "input_cost_per_1m": 5.0,
+      "output_cost_per_1m": 30.0,
+      "context_window": 1050000,
+      "region": "global",
+      "mmlu_score": 93.6,
+      "arena_elo": 1365,
+      "avg_throughput_tps": 90.0,
+      "category": "Frontier Reasoning",
+      "blended_cost_per_1m": 11.25,
+      "tokens_per_dollar": 88888,
+      "efficiency_score": 8.32,
+      "tokens_per_dollar_formatted": "88,888"
+    },
+    {
+      "provider": "OpenAI / Azure",
+      "model": "GPT-5.6 Sol Pro",
+      "input_cost_per_1m": 5.0,
+      "output_cost_per_1m": 30.0,
+      "context_window": 1050000,
+      "region": "global",
+      "mmlu_score": 93.6,
+      "arena_elo": 1365,
+      "avg_throughput_tps": 90.0,
+      "category": "Frontier Reasoning",
+      "blended_cost_per_1m": 11.25,
+      "tokens_per_dollar": 88888,
+      "efficiency_score": 8.32,
+      "tokens_per_dollar_formatted": "88,888"
     },
     {
       "provider": "OpenAI / Azure",
