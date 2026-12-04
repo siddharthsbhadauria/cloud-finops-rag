@@ -1,22 +1,22 @@
 window.FINOPS_DATA = {
-  "generated_at": "2026-12-03T03:23:16Z",
+  "generated_at": "2026-12-04T04:56:54Z",
   "total_models_tracked": 60,
   "providers": [
+    "Anthropic / AWS",
+    "OpenAI / Azure",
     "Mistral AI",
+    "xAI / Grok",
+    "DeepSeek API",
     "Google / GCP",
     "Qwen / Alibaba",
-    "Meta AI",
-    "OpenAI / Azure",
-    "xAI / Grok",
-    "Anthropic / AWS",
-    "DeepSeek API"
+    "Meta AI"
   ],
   "summary": {
-    "timestamp": "2026-12-03 03:23 UTC",
+    "timestamp": "2026-12-04 04:56 UTC",
     "best_efficiency": "Qwen3.7 Flash",
     "lowest_cost": "Qwen3.7 Flash",
     "top_frontier": "Claude Fable 5.1",
-    "markdown_brief": "### Daily LLM price summary\n*2026-12-03 03:23 UTC*\n\n1. **Best value**: Qwen3.7 Flash (Qwen / Alibaba), value score 1609.09 (MMLU 88.5 at $0.055 per 1M tokens).\n2. **Cheapest**: Qwen3.7 Flash (Qwen / Alibaba) at $0.055 per 1M blended tokens.\n3. **Highest MMLU**: Claude Fable 5.1 at 96.8."
+    "markdown_brief": "### Daily LLM price summary\n*2026-12-04 04:56 UTC*\n\n1. **Best value**: Qwen3.7 Flash (Qwen / Alibaba), value score 1609.09 (MMLU 88.5 at $0.055 per 1M tokens).\n2. **Cheapest**: Qwen3.7 Flash (Qwen / Alibaba) at $0.055 per 1M blended tokens.\n3. **Highest MMLU**: Claude Fable 5.1 at 96.8."
   },
   "models": [
     {
@@ -66,6 +66,22 @@ window.FINOPS_DATA = {
       "tokens_per_dollar": 9832841,
       "efficiency_score": 889.87,
       "tokens_per_dollar_formatted": "9,832,841"
+    },
+    {
+      "provider": "DeepSeek API",
+      "model": "DeepSeek V4 Flash 0731",
+      "input_cost_per_1m": 0.0458,
+      "output_cost_per_1m": 0.27,
+      "context_window": 1048576,
+      "region": "global",
+      "mmlu_score": 90.5,
+      "arena_elo": 1315,
+      "avg_throughput_tps": 165.0,
+      "category": "Ultra Low Cost High Speed",
+      "blended_cost_per_1m": 0.1018,
+      "tokens_per_dollar": 9823182,
+      "efficiency_score": 889.0,
+      "tokens_per_dollar_formatted": "9,823,182"
     },
     {
       "provider": "Meta AI",
@@ -118,7 +134,7 @@ window.FINOPS_DATA = {
     {
       "provider": "DeepSeek API",
       "model": "DeepSeek V4.1 Flash",
-      "input_cost_per_1m": 0.051,
+      "input_cost_per_1m": 0.0505,
       "output_cost_per_1m": 0.48,
       "context_window": 1048576,
       "region": "global",
@@ -126,26 +142,10 @@ window.FINOPS_DATA = {
       "arena_elo": 1345,
       "avg_throughput_tps": 90.0,
       "category": "Next-Gen Open Reasoning",
-      "blended_cost_per_1m": 0.1583,
-      "tokens_per_dollar": 6317119,
-      "efficiency_score": 584.33,
-      "tokens_per_dollar_formatted": "6,317,119"
-    },
-    {
-      "provider": "DeepSeek API",
-      "model": "DeepSeek V4 Flash 0731",
-      "input_cost_per_1m": 0.13,
-      "output_cost_per_1m": 0.23,
-      "context_window": 1048576,
-      "region": "global",
-      "mmlu_score": 90.5,
-      "arena_elo": 1315,
-      "avg_throughput_tps": 165.0,
-      "category": "Ultra Low Cost High Speed",
-      "blended_cost_per_1m": 0.155,
-      "tokens_per_dollar": 6451612,
-      "efficiency_score": 583.87,
-      "tokens_per_dollar_formatted": "6,451,612"
+      "blended_cost_per_1m": 0.1579,
+      "tokens_per_dollar": 6333122,
+      "efficiency_score": 585.81,
+      "tokens_per_dollar_formatted": "6,333,122"
     },
     {
       "provider": "Google / GCP",
@@ -438,7 +438,7 @@ window.FINOPS_DATA = {
     {
       "provider": "DeepSeek API",
       "model": "DeepSeek V4 Pro 0813",
-      "input_cost_per_1m": 0.2475,
+      "input_cost_per_1m": 0.2819,
       "output_cost_per_1m": 4.4,
       "context_window": 1048576,
       "region": "global",
@@ -446,10 +446,10 @@ window.FINOPS_DATA = {
       "arena_elo": 1355,
       "avg_throughput_tps": 90.0,
       "category": "Next-Gen Open Reasoning Leader",
-      "blended_cost_per_1m": 1.2856,
-      "tokens_per_dollar": 777846,
-      "efficiency_score": 72.5,
-      "tokens_per_dollar_formatted": "777,846"
+      "blended_cost_per_1m": 1.3114,
+      "tokens_per_dollar": 762543,
+      "efficiency_score": 71.07,
+      "tokens_per_dollar_formatted": "762,543"
     },
     {
       "provider": "Google / GCP",
