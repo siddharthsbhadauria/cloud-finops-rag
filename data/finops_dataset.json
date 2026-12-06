@@ -1,22 +1,22 @@
 {
-  "generated_at": "2026-12-05T12:53:16Z",
+  "generated_at": "2026-12-06T12:50:42Z",
   "total_models_tracked": 60,
   "providers": [
-    "Mistral AI",
-    "Google / GCP",
-    "OpenAI / Azure",
-    "xAI / Grok",
-    "DeepSeek API",
-    "Anthropic / AWS",
     "Qwen / Alibaba",
-    "Meta AI"
+    "DeepSeek API",
+    "Meta AI",
+    "OpenAI / Azure",
+    "Google / GCP",
+    "xAI / Grok",
+    "Anthropic / AWS",
+    "Mistral AI"
   ],
   "summary": {
-    "timestamp": "2026-12-05 12:53 UTC",
+    "timestamp": "2026-12-06 12:50 UTC",
     "best_efficiency": "Qwen3.7 Flash",
     "lowest_cost": "Qwen3.7 Flash",
     "top_frontier": "Claude Fable 5.1",
-    "markdown_brief": "### Daily LLM price summary\n*2026-12-05 12:53 UTC*\n\n1. **Best value**: Qwen3.7 Flash (Qwen / Alibaba), value score 1609.09 (MMLU 88.5 at $0.055 per 1M tokens).\n2. **Cheapest**: Qwen3.7 Flash (Qwen / Alibaba) at $0.055 per 1M blended tokens.\n3. **Highest MMLU**: Claude Fable 5.1 at 96.8."
+    "markdown_brief": "### Daily LLM price summary\n*2026-12-06 12:50 UTC*\n\n1. **Best value**: Qwen3.7 Flash (Qwen / Alibaba), value score 1609.09 (MMLU 88.5 at $0.055 per 1M tokens).\n2. **Cheapest**: Qwen3.7 Flash (Qwen / Alibaba) at $0.055 per 1M blended tokens.\n3. **Highest MMLU**: Claude Fable 5.1 at 96.8."
   },
   "models": [
     {
@@ -54,18 +54,18 @@
     {
       "provider": "DeepSeek API",
       "model": "DeepSeek V4 Flash 0731",
-      "input_cost_per_1m": 0.0458,
-      "output_cost_per_1m": 0.27,
+      "input_cost_per_1m": 0.06,
+      "output_cost_per_1m": 0.18,
       "context_window": 1048576,
       "region": "global",
       "mmlu_score": 90.5,
       "arena_elo": 1315,
       "avg_throughput_tps": 165.0,
       "category": "Ultra Low Cost High Speed",
-      "blended_cost_per_1m": 0.1018,
-      "tokens_per_dollar": 9823182,
-      "efficiency_score": 889.0,
-      "tokens_per_dollar_formatted": "9,823,182"
+      "blended_cost_per_1m": 0.09,
+      "tokens_per_dollar": 11111111,
+      "efficiency_score": 1005.56,
+      "tokens_per_dollar_formatted": "11,111,111"
     },
     {
       "provider": "DeepSeek API",
@@ -146,6 +146,22 @@
       "tokens_per_dollar": 6341154,
       "efficiency_score": 586.56,
       "tokens_per_dollar_formatted": "6,341,154"
+    },
+    {
+      "provider": "Mistral AI",
+      "model": "Ministral 3 8B 2512",
+      "input_cost_per_1m": 0.15,
+      "output_cost_per_1m": 0.15,
+      "context_window": 262144,
+      "region": "global",
+      "mmlu_score": 77.2,
+      "arena_elo": 1257,
+      "avg_throughput_tps": 85.0,
+      "category": "API AI Model",
+      "blended_cost_per_1m": 0.15,
+      "tokens_per_dollar": 6666666,
+      "efficiency_score": 514.67,
+      "tokens_per_dollar_formatted": "6,666,666"
     },
     {
       "provider": "Qwen / Alibaba",
@@ -402,22 +418,6 @@
       "tokens_per_dollar": 1333333,
       "efficiency_score": 121.07,
       "tokens_per_dollar_formatted": "1,333,333"
-    },
-    {
-      "provider": "Mistral AI",
-      "model": "Devstral 2 2512",
-      "input_cost_per_1m": 0.4,
-      "output_cost_per_1m": 2.0,
-      "context_window": 262144,
-      "region": "global",
-      "mmlu_score": 87.2,
-      "arena_elo": 1337,
-      "avg_throughput_tps": 85.0,
-      "category": "API AI Model",
-      "blended_cost_per_1m": 0.8,
-      "tokens_per_dollar": 1250000,
-      "efficiency_score": 109.0,
-      "tokens_per_dollar_formatted": "1,250,000"
     },
     {
       "provider": "Google / GCP",
