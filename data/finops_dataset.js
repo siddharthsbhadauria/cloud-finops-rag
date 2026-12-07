@@ -1,22 +1,22 @@
 window.FINOPS_DATA = {
-  "generated_at": "2026-12-06T12:50:42Z",
+  "generated_at": "2026-12-07T14:36:36Z",
   "total_models_tracked": 60,
   "providers": [
     "Qwen / Alibaba",
-    "DeepSeek API",
-    "Meta AI",
-    "OpenAI / Azure",
-    "Google / GCP",
     "xAI / Grok",
     "Anthropic / AWS",
-    "Mistral AI"
+    "Meta AI",
+    "OpenAI / Azure",
+    "Mistral AI",
+    "DeepSeek API",
+    "Google / GCP"
   ],
   "summary": {
-    "timestamp": "2026-12-06 12:50 UTC",
+    "timestamp": "2026-12-07 14:36 UTC",
     "best_efficiency": "Qwen3.7 Flash",
     "lowest_cost": "Qwen3.7 Flash",
     "top_frontier": "Claude Fable 5.1",
-    "markdown_brief": "### Daily LLM price summary\n*2026-12-06 12:50 UTC*\n\n1. **Best value**: Qwen3.7 Flash (Qwen / Alibaba), value score 1609.09 (MMLU 88.5 at $0.055 per 1M tokens).\n2. **Cheapest**: Qwen3.7 Flash (Qwen / Alibaba) at $0.055 per 1M blended tokens.\n3. **Highest MMLU**: Claude Fable 5.1 at 96.8."
+    "markdown_brief": "### Daily LLM price summary\n*2026-12-07 14:36 UTC*\n\n1. **Best value**: Qwen3.7 Flash (Qwen / Alibaba), value score 1609.09 (MMLU 88.5 at $0.055 per 1M tokens).\n2. **Cheapest**: Qwen3.7 Flash (Qwen / Alibaba) at $0.055 per 1M blended tokens.\n3. **Highest MMLU**: Claude Fable 5.1 at 96.8."
   },
   "models": [
     {
@@ -454,7 +454,7 @@ window.FINOPS_DATA = {
     {
       "provider": "DeepSeek API",
       "model": "DeepSeek V4 Pro 0813",
-      "input_cost_per_1m": 0.1307,
+      "input_cost_per_1m": 0.2173,
       "output_cost_per_1m": 4.4,
       "context_window": 1048576,
       "region": "global",
@@ -462,10 +462,10 @@ window.FINOPS_DATA = {
       "arena_elo": 1355,
       "avg_throughput_tps": 90.0,
       "category": "Next-Gen Open Reasoning Leader",
-      "blended_cost_per_1m": 1.198,
-      "tokens_per_dollar": 834724,
-      "efficiency_score": 77.8,
-      "tokens_per_dollar_formatted": "834,724"
+      "blended_cost_per_1m": 1.263,
+      "tokens_per_dollar": 791765,
+      "efficiency_score": 73.79,
+      "tokens_per_dollar_formatted": "791,765"
     },
     {
       "provider": "Google / GCP",
