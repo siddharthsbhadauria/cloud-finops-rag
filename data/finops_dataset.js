@@ -1,22 +1,22 @@
 window.FINOPS_DATA = {
-  "generated_at": "2026-12-12T19:13:40Z",
+  "generated_at": "2026-12-13T18:47:14Z",
   "total_models_tracked": 60,
   "providers": [
-    "xAI / Grok",
-    "Mistral AI",
-    "Qwen / Alibaba",
-    "Google / GCP",
-    "DeepSeek API",
     "Anthropic / AWS",
+    "Mistral AI",
+    "xAI / Grok",
     "Meta AI",
-    "OpenAI / Azure"
+    "OpenAI / Azure",
+    "Google / GCP",
+    "Qwen / Alibaba",
+    "DeepSeek API"
   ],
   "summary": {
-    "timestamp": "2026-12-12 19:13 UTC",
+    "timestamp": "2026-12-13 18:47 UTC",
     "best_efficiency": "DeepSeek V4 Flash 0731",
     "lowest_cost": "DeepSeek V4 Flash 0731",
     "top_frontier": "Claude Fable 5.1",
-    "markdown_brief": "### Daily LLM price summary\n*2026-12-12 19:13 UTC*\n\n1. **Best value**: DeepSeek V4 Flash 0731 (DeepSeek API), value score 1005.56 (MMLU 90.5 at $0.090 per 1M tokens).\n2. **Cheapest**: DeepSeek V4 Flash 0731 (DeepSeek API) at $0.090 per 1M blended tokens.\n3. **Highest MMLU**: Claude Fable 5.1 at 96.8."
+    "markdown_brief": "### Daily LLM price summary\n*2026-12-13 18:47 UTC*\n\n1. **Best value**: DeepSeek V4 Flash 0731 (DeepSeek API), value score 1005.56 (MMLU 90.5 at $0.090 per 1M tokens).\n2. **Cheapest**: DeepSeek V4 Flash 0731 (DeepSeek API) at $0.090 per 1M blended tokens.\n3. **Highest MMLU**: Claude Fable 5.1 at 96.8."
   },
   "models": [
     {
@@ -100,22 +100,6 @@ window.FINOPS_DATA = {
       "tokens_per_dollar_formatted": "6,666,666"
     },
     {
-      "provider": "DeepSeek API",
-      "model": "DeepSeek V4.1 Flash",
-      "input_cost_per_1m": 0.15,
-      "output_cost_per_1m": 0.2,
-      "context_window": 1048576,
-      "region": "global",
-      "mmlu_score": 92.5,
-      "arena_elo": 1345,
-      "avg_throughput_tps": 90.0,
-      "category": "Next-Gen Open Reasoning",
-      "blended_cost_per_1m": 0.1625,
-      "tokens_per_dollar": 6153846,
-      "efficiency_score": 569.23,
-      "tokens_per_dollar_formatted": "6,153,846"
-    },
-    {
       "provider": "Mistral AI",
       "model": "Ministral 3 8B 2512",
       "input_cost_per_1m": 0.15,
@@ -130,6 +114,22 @@ window.FINOPS_DATA = {
       "tokens_per_dollar": 6666666,
       "efficiency_score": 514.67,
       "tokens_per_dollar_formatted": "6,666,666"
+    },
+    {
+      "provider": "DeepSeek API",
+      "model": "DeepSeek V4.1 Flash",
+      "input_cost_per_1m": 0.14,
+      "output_cost_per_1m": 0.42,
+      "context_window": 1048576,
+      "region": "global",
+      "mmlu_score": 92.5,
+      "arena_elo": 1345,
+      "avg_throughput_tps": 90.0,
+      "category": "Next-Gen Open Reasoning",
+      "blended_cost_per_1m": 0.21,
+      "tokens_per_dollar": 4761904,
+      "efficiency_score": 440.48,
+      "tokens_per_dollar_formatted": "4,761,904"
     },
     {
       "provider": "Qwen / Alibaba",
@@ -244,6 +244,22 @@ window.FINOPS_DATA = {
       "tokens_per_dollar_formatted": "2,797,202"
     },
     {
+      "provider": "Qwen / Alibaba",
+      "model": "Qwen3.8 27B",
+      "input_cost_per_1m": 0.04,
+      "output_cost_per_1m": 1.35,
+      "context_window": 1024000,
+      "region": "global",
+      "mmlu_score": 91.0,
+      "arena_elo": 1320,
+      "avg_throughput_tps": 105.0,
+      "category": "High-Efficiency Coding Frontier",
+      "blended_cost_per_1m": 0.3675,
+      "tokens_per_dollar": 2721088,
+      "efficiency_score": 247.62,
+      "tokens_per_dollar_formatted": "2,721,088"
+    },
+    {
       "provider": "OpenAI / Azure",
       "model": "GPT-5.6 Luna",
       "input_cost_per_1m": 0.2,
@@ -322,22 +338,6 @@ window.FINOPS_DATA = {
       "tokens_per_dollar": 1904761,
       "efficiency_score": 176.19,
       "tokens_per_dollar_formatted": "1,904,761"
-    },
-    {
-      "provider": "Qwen / Alibaba",
-      "model": "Qwen3.8 27B",
-      "input_cost_per_1m": 0.06,
-      "output_cost_per_1m": 1.96,
-      "context_window": 1024000,
-      "region": "global",
-      "mmlu_score": 91.0,
-      "arena_elo": 1320,
-      "avg_throughput_tps": 105.0,
-      "category": "High-Efficiency Coding Frontier",
-      "blended_cost_per_1m": 0.535,
-      "tokens_per_dollar": 1869158,
-      "efficiency_score": 170.09,
-      "tokens_per_dollar_formatted": "1,869,158"
     },
     {
       "provider": "Meta AI",
@@ -837,7 +837,7 @@ window.FINOPS_DATA = {
     },
     {
       "provider": "OpenAI / Azure",
-      "model": "GPT-5.6 Sol",
+      "model": "GPT-5.6 Sol Pro",
       "input_cost_per_1m": 5.0,
       "output_cost_per_1m": 30.0,
       "context_window": 1050000,
@@ -853,19 +853,19 @@ window.FINOPS_DATA = {
     },
     {
       "provider": "OpenAI / Azure",
-      "model": "GPT-5.6 Sol Pro",
-      "input_cost_per_1m": 5.0,
-      "output_cost_per_1m": 30.0,
+      "model": "GPT-5.6 Sol",
+      "input_cost_per_1m": 5.5,
+      "output_cost_per_1m": 33.0,
       "context_window": 1050000,
       "region": "global",
       "mmlu_score": 93.6,
       "arena_elo": 1365,
       "avg_throughput_tps": 90.0,
       "category": "Frontier Reasoning",
-      "blended_cost_per_1m": 11.25,
-      "tokens_per_dollar": 88888,
-      "efficiency_score": 8.32,
-      "tokens_per_dollar_formatted": "88,888"
+      "blended_cost_per_1m": 12.375,
+      "tokens_per_dollar": 80808,
+      "efficiency_score": 7.56,
+      "tokens_per_dollar_formatted": "80,808"
     },
     {
       "provider": "OpenAI / Azure",
