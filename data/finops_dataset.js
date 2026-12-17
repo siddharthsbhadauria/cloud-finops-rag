@@ -1,22 +1,22 @@
 window.FINOPS_DATA = {
-  "generated_at": "2026-12-16T15:01:02Z",
+  "generated_at": "2026-12-17T10:44:35Z",
   "total_models_tracked": 60,
   "providers": [
-    "Anthropic / AWS",
-    "Meta AI",
-    "xAI / Grok",
-    "Google / GCP",
-    "Mistral AI",
-    "OpenAI / Azure",
     "Qwen / Alibaba",
+    "Mistral AI",
+    "Google / GCP",
+    "Meta AI",
+    "Anthropic / AWS",
+    "OpenAI / Azure",
+    "xAI / Grok",
     "DeepSeek API"
   ],
   "summary": {
-    "timestamp": "2026-12-16 15:01 UTC",
+    "timestamp": "2026-12-17 10:44 UTC",
     "best_efficiency": "DeepSeek V4 Flash Latest",
     "lowest_cost": "DeepSeek V4 Flash Latest",
     "top_frontier": "Claude Fable 5.1",
-    "markdown_brief": "### Daily LLM price summary\n*2026-12-16 15:01 UTC*\n\n1. **Best value**: DeepSeek V4 Flash Latest (DeepSeek API), value score 1005.56 (MMLU 90.5 at $0.090 per 1M tokens).\n2. **Cheapest**: DeepSeek V4 Flash Latest (DeepSeek API) at $0.090 per 1M blended tokens.\n3. **Highest MMLU**: Claude Fable 5.1 at 96.8."
+    "markdown_brief": "### Daily LLM price summary\n*2026-12-17 10:44 UTC*\n\n1. **Best value**: DeepSeek V4 Flash Latest (DeepSeek API), value score 1005.56 (MMLU 90.5 at $0.090 per 1M tokens).\n2. **Cheapest**: DeepSeek V4 Flash Latest (DeepSeek API) at $0.090 per 1M blended tokens.\n3. **Highest MMLU**: Claude Fable 5.1 at 96.8."
   },
   "models": [
     {
@@ -82,6 +82,22 @@ window.FINOPS_DATA = {
       "tokens_per_dollar": 8000000,
       "efficiency_score": 704.0,
       "tokens_per_dollar_formatted": "8,000,000"
+    },
+    {
+      "provider": "DeepSeek API",
+      "model": "DeepSeek V4.1 Flash 1214",
+      "input_cost_per_1m": 0.034,
+      "output_cost_per_1m": 0.46,
+      "context_window": 1048576,
+      "region": "global",
+      "mmlu_score": 92.5,
+      "arena_elo": 1345,
+      "avg_throughput_tps": 90.0,
+      "category": "Next-Gen Open Reasoning",
+      "blended_cost_per_1m": 0.1405,
+      "tokens_per_dollar": 7117437,
+      "efficiency_score": 658.36,
+      "tokens_per_dollar_formatted": "7,117,437"
     },
     {
       "provider": "Meta AI",
@@ -196,38 +212,6 @@ window.FINOPS_DATA = {
       "tokens_per_dollar_formatted": "4,347,826"
     },
     {
-      "provider": "Qwen / Alibaba",
-      "model": "Qwen3.8 Flash Next",
-      "input_cost_per_1m": 0.15,
-      "output_cost_per_1m": 0.5,
-      "context_window": 262144,
-      "region": "global",
-      "mmlu_score": 87.8,
-      "arena_elo": 1275,
-      "avg_throughput_tps": 170.0,
-      "category": "Ultra Fast Coding Model",
-      "blended_cost_per_1m": 0.2375,
-      "tokens_per_dollar": 4210526,
-      "efficiency_score": 369.68,
-      "tokens_per_dollar_formatted": "4,210,526"
-    },
-    {
-      "provider": "DeepSeek API",
-      "model": "DeepSeek V4.1 Flash 1214",
-      "input_cost_per_1m": 0.15,
-      "output_cost_per_1m": 0.6,
-      "context_window": 1048576,
-      "region": "global",
-      "mmlu_score": 92.5,
-      "arena_elo": 1345,
-      "avg_throughput_tps": 90.0,
-      "category": "Next-Gen Open Reasoning",
-      "blended_cost_per_1m": 0.2625,
-      "tokens_per_dollar": 3809523,
-      "efficiency_score": 352.38,
-      "tokens_per_dollar_formatted": "3,809,523"
-    },
-    {
       "provider": "Mistral AI",
       "model": "Mistral Small 4",
       "input_cost_per_1m": 0.15,
@@ -258,6 +242,22 @@ window.FINOPS_DATA = {
       "tokens_per_dollar": 3092145,
       "efficiency_score": 279.84,
       "tokens_per_dollar_formatted": "3,092,145"
+    },
+    {
+      "provider": "Qwen / Alibaba",
+      "model": "Qwen3.8 27B (TEE)",
+      "input_cost_per_1m": 0.06,
+      "output_cost_per_1m": 1.25,
+      "context_window": 262144,
+      "region": "global",
+      "mmlu_score": 91.0,
+      "arena_elo": 1320,
+      "avg_throughput_tps": 105.0,
+      "category": "High-Efficiency Coding Frontier",
+      "blended_cost_per_1m": 0.3575,
+      "tokens_per_dollar": 2797202,
+      "efficiency_score": 254.55,
+      "tokens_per_dollar_formatted": "2,797,202"
     },
     {
       "provider": "Qwen / Alibaba",
