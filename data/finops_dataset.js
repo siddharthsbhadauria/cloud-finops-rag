@@ -1,22 +1,22 @@
 window.FINOPS_DATA = {
-  "generated_at": "2026-12-20T09:53:30Z",
+  "generated_at": "2026-12-21T11:28:42Z",
   "total_models_tracked": 60,
   "providers": [
+    "Qwen / Alibaba",
+    "Anthropic / AWS",
+    "OpenAI / Azure",
+    "Google / GCP",
+    "Meta AI",
     "Mistral AI",
     "xAI / Grok",
-    "Qwen / Alibaba",
-    "DeepSeek API",
-    "Meta AI",
-    "Google / GCP",
-    "Anthropic / AWS",
-    "OpenAI / Azure"
+    "DeepSeek API"
   ],
   "summary": {
-    "timestamp": "2026-12-20 09:53 UTC",
+    "timestamp": "2026-12-21 11:28 UTC",
     "best_efficiency": "Mistral 5 Nano",
     "lowest_cost": "Mistral 5 Nano",
     "top_frontier": "Claude Fable 5.1",
-    "markdown_brief": "### Daily LLM price summary\n*2026-12-20 09:53 UTC*\n\n1. **Best value**: Mistral 5 Nano (Mistral AI), value score 1300.81 (MMLU 80.0 at $0.061 per 1M tokens).\n2. **Cheapest**: Mistral 5 Nano (Mistral AI) at $0.061 per 1M blended tokens.\n3. **Highest MMLU**: Claude Fable 5.1 at 96.8."
+    "markdown_brief": "### Daily LLM price summary\n*2026-12-21 11:28 UTC*\n\n1. **Best value**: Mistral 5 Nano (Mistral AI), value score 1300.81 (MMLU 80.0 at $0.061 per 1M tokens).\n2. **Cheapest**: Mistral 5 Nano (Mistral AI) at $0.061 per 1M blended tokens.\n3. **Highest MMLU**: Claude Fable 5.1 at 96.8."
   },
   "models": [
     {
@@ -101,22 +101,6 @@ window.FINOPS_DATA = {
     },
     {
       "provider": "DeepSeek API",
-      "model": "DeepSeek V4.1 Flash",
-      "input_cost_per_1m": 0.05,
-      "output_cost_per_1m": 0.48,
-      "context_window": 1048576,
-      "region": "global",
-      "mmlu_score": 92.5,
-      "arena_elo": 1345,
-      "avg_throughput_tps": 90.0,
-      "category": "Next-Gen Open Reasoning",
-      "blended_cost_per_1m": 0.1575,
-      "tokens_per_dollar": 6349206,
-      "efficiency_score": 587.3,
-      "tokens_per_dollar_formatted": "6,349,206"
-    },
-    {
-      "provider": "DeepSeek API",
       "model": "DeepSeek V4.1 Flash 1214",
       "input_cost_per_1m": 0.034,
       "output_cost_per_1m": 0.6,
@@ -180,6 +164,22 @@ window.FINOPS_DATA = {
       "tokens_per_dollar_formatted": "4,347,826"
     },
     {
+      "provider": "DeepSeek API",
+      "model": "DeepSeek V4.1 Flash",
+      "input_cost_per_1m": 0.13,
+      "output_cost_per_1m": 0.59,
+      "context_window": 1048576,
+      "region": "global",
+      "mmlu_score": 92.5,
+      "arena_elo": 1345,
+      "avg_throughput_tps": 90.0,
+      "category": "Next-Gen Open Reasoning",
+      "blended_cost_per_1m": 0.245,
+      "tokens_per_dollar": 4081632,
+      "efficiency_score": 377.55,
+      "tokens_per_dollar_formatted": "4,081,632"
+    },
+    {
       "provider": "Mistral AI",
       "model": "Mistral Small 4",
       "input_cost_per_1m": 0.15,
@@ -212,6 +212,22 @@ window.FINOPS_DATA = {
       "tokens_per_dollar_formatted": "3,092,145"
     },
     {
+      "provider": "Qwen / Alibaba",
+      "model": "Qwen3.8 27B (TEE)",
+      "input_cost_per_1m": 0.04,
+      "output_cost_per_1m": 1.25,
+      "context_window": 262144,
+      "region": "global",
+      "mmlu_score": 91.0,
+      "arena_elo": 1320,
+      "avg_throughput_tps": 105.0,
+      "category": "High-Efficiency Coding Frontier",
+      "blended_cost_per_1m": 0.3425,
+      "tokens_per_dollar": 2919708,
+      "efficiency_score": 265.69,
+      "tokens_per_dollar_formatted": "2,919,708"
+    },
+    {
       "provider": "OpenAI / Azure",
       "model": "GPT-5.6 Luna",
       "input_cost_per_1m": 0.2,
@@ -242,22 +258,6 @@ window.FINOPS_DATA = {
       "tokens_per_dollar": 2222222,
       "efficiency_score": 208.67,
       "tokens_per_dollar_formatted": "2,222,222"
-    },
-    {
-      "provider": "Qwen / Alibaba",
-      "model": "Qwen3.8 27B (TEE)",
-      "input_cost_per_1m": 0.075,
-      "output_cost_per_1m": 1.56,
-      "context_window": 262144,
-      "region": "global",
-      "mmlu_score": 91.0,
-      "arena_elo": 1320,
-      "avg_throughput_tps": 105.0,
-      "category": "High-Efficiency Coding Frontier",
-      "blended_cost_per_1m": 0.4463,
-      "tokens_per_dollar": 2240645,
-      "efficiency_score": 203.9,
-      "tokens_per_dollar_formatted": "2,240,645"
     },
     {
       "provider": "Mistral AI",
