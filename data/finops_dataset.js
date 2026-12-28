@@ -1,22 +1,22 @@
 window.FINOPS_DATA = {
-  "generated_at": "2026-12-27T10:55:52Z",
+  "generated_at": "2026-12-28T12:46:00Z",
   "total_models_tracked": 60,
   "providers": [
-    "OpenAI / Azure",
-    "Anthropic / AWS",
-    "Qwen / Alibaba",
-    "Meta AI",
     "DeepSeek API",
+    "Qwen / Alibaba",
+    "xAI / Grok",
+    "Anthropic / AWS",
+    "Meta AI",
     "Mistral AI",
     "Google / GCP",
-    "xAI / Grok"
+    "OpenAI / Azure"
   ],
   "summary": {
-    "timestamp": "2026-12-27 10:55 UTC",
+    "timestamp": "2026-12-28 12:46 UTC",
     "best_efficiency": "DeepSeek V4.1 Flash 1214",
     "lowest_cost": "DeepSeek V4.1 Flash 1214",
     "top_frontier": "Claude Fable 5.1",
-    "markdown_brief": "### Daily LLM price summary\n*2026-12-27 10:55 UTC*\n\n1. **Best value**: DeepSeek V4.1 Flash 1214 (DeepSeek API), value score 2312.5 (MMLU 92.5 at $0.040 per 1M tokens).\n2. **Cheapest**: DeepSeek V4.1 Flash 1214 (DeepSeek API) at $0.040 per 1M blended tokens.\n3. **Highest MMLU**: Claude Fable 5.1 at 96.8."
+    "markdown_brief": "### Daily LLM price summary\n*2026-12-28 12:46 UTC*\n\n1. **Best value**: DeepSeek V4.1 Flash 1214 (DeepSeek API), value score 2312.5 (MMLU 92.5 at $0.040 per 1M tokens).\n2. **Cheapest**: DeepSeek V4.1 Flash 1214 (DeepSeek API) at $0.040 per 1M blended tokens.\n3. **Highest MMLU**: Claude Fable 5.1 at 96.8."
   },
   "models": [
     {
@@ -294,18 +294,18 @@ window.FINOPS_DATA = {
     {
       "provider": "Qwen / Alibaba",
       "model": "Qwen3.8 27B",
-      "input_cost_per_1m": 0.04,
-      "output_cost_per_1m": 2.3,
+      "input_cost_per_1m": 0.06,
+      "output_cost_per_1m": 1.96,
       "context_window": 1024000,
       "region": "global",
       "mmlu_score": 91.0,
       "arena_elo": 1320,
       "avg_throughput_tps": 105.0,
       "category": "High-Efficiency Coding Frontier",
-      "blended_cost_per_1m": 0.605,
-      "tokens_per_dollar": 1652892,
-      "efficiency_score": 150.41,
-      "tokens_per_dollar_formatted": "1,652,892"
+      "blended_cost_per_1m": 0.535,
+      "tokens_per_dollar": 1869158,
+      "efficiency_score": 170.09,
+      "tokens_per_dollar_formatted": "1,869,158"
     },
     {
       "provider": "Meta AI",
