@@ -1,22 +1,22 @@
 window.FINOPS_DATA = {
-  "generated_at": "2026-12-30T11:30:21Z",
+  "generated_at": "2026-12-31T11:53:27Z",
   "total_models_tracked": 60,
   "providers": [
-    "Mistral AI",
+    "OpenAI / Azure",
     "xAI / Grok",
-    "Anthropic / AWS",
     "DeepSeek API",
     "Qwen / Alibaba",
     "Meta AI",
-    "Google / GCP",
-    "OpenAI / Azure"
+    "Anthropic / AWS",
+    "Mistral AI",
+    "Google / GCP"
   ],
   "summary": {
-    "timestamp": "2026-12-30 11:30 UTC",
+    "timestamp": "2026-12-31 11:53 UTC",
     "best_efficiency": "Mistral 5 Nano",
     "lowest_cost": "Mistral 5 Nano",
     "top_frontier": "Claude Fable 5.1",
-    "markdown_brief": "### Daily LLM price summary\n*2026-12-30 11:30 UTC*\n\n1. **Best value**: Mistral 5 Nano (Mistral AI), value score 1300.81 (MMLU 80.0 at $0.061 per 1M tokens).\n2. **Cheapest**: Mistral 5 Nano (Mistral AI) at $0.061 per 1M blended tokens.\n3. **Highest MMLU**: Claude Fable 5.1 at 96.8."
+    "markdown_brief": "### Daily LLM price summary\n*2026-12-31 11:53 UTC*\n\n1. **Best value**: Mistral 5 Nano (Mistral AI), value score 1300.81 (MMLU 80.0 at $0.061 per 1M tokens).\n2. **Cheapest**: Mistral 5 Nano (Mistral AI) at $0.061 per 1M blended tokens.\n3. **Highest MMLU**: Claude Fable 5.1 at 96.8."
   },
   "models": [
     {
