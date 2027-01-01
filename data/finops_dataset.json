@@ -1,22 +1,22 @@
 {
-  "generated_at": "2026-12-31T11:53:27Z",
+  "generated_at": "2027-01-01T12:06:18Z",
   "total_models_tracked": 60,
   "providers": [
-    "OpenAI / Azure",
-    "xAI / Grok",
+    "Mistral AI",
     "DeepSeek API",
+    "OpenAI / Azure",
     "Qwen / Alibaba",
     "Meta AI",
-    "Anthropic / AWS",
-    "Mistral AI",
-    "Google / GCP"
+    "xAI / Grok",
+    "Google / GCP",
+    "Anthropic / AWS"
   ],
   "summary": {
-    "timestamp": "2026-12-31 11:53 UTC",
+    "timestamp": "2027-01-01 12:06 UTC",
     "best_efficiency": "Mistral 5 Nano",
     "lowest_cost": "Mistral 5 Nano",
     "top_frontier": "Claude Fable 5.1",
-    "markdown_brief": "### Daily LLM price summary\n*2026-12-31 11:53 UTC*\n\n1. **Best value**: Mistral 5 Nano (Mistral AI), value score 1300.81 (MMLU 80.0 at $0.061 per 1M tokens).\n2. **Cheapest**: Mistral 5 Nano (Mistral AI) at $0.061 per 1M blended tokens.\n3. **Highest MMLU**: Claude Fable 5.1 at 96.8."
+    "markdown_brief": "### Daily LLM price summary\n*2027-01-01 12:06 UTC*\n\n1. **Best value**: Mistral 5 Nano (Mistral AI), value score 1300.81 (MMLU 80.0 at $0.061 per 1M tokens).\n2. **Cheapest**: Mistral 5 Nano (Mistral AI) at $0.061 per 1M blended tokens.\n3. **Highest MMLU**: Claude Fable 5.1 at 96.8."
   },
   "models": [
     {
@@ -34,22 +34,6 @@
       "tokens_per_dollar": 16260162,
       "efficiency_score": 1300.81,
       "tokens_per_dollar_formatted": "16,260,162"
-    },
-    {
-      "provider": "DeepSeek API",
-      "model": "DeepSeek V4.1 Flash",
-      "input_cost_per_1m": 0.05,
-      "output_cost_per_1m": 0.24,
-      "context_window": 1048576,
-      "region": "global",
-      "mmlu_score": 92.5,
-      "arena_elo": 1345,
-      "avg_throughput_tps": 90.0,
-      "category": "Next-Gen Open Reasoning",
-      "blended_cost_per_1m": 0.0975,
-      "tokens_per_dollar": 10256410,
-      "efficiency_score": 948.72,
-      "tokens_per_dollar_formatted": "10,256,410"
     },
     {
       "provider": "DeepSeek API",
@@ -132,6 +116,22 @@
       "tokens_per_dollar_formatted": "4,347,826"
     },
     {
+      "provider": "Mistral AI",
+      "model": "Ministral 3 14B 2512",
+      "input_cost_per_1m": 0.2,
+      "output_cost_per_1m": 0.2,
+      "context_window": 262144,
+      "region": "global",
+      "mmlu_score": 77.2,
+      "arena_elo": 1257,
+      "avg_throughput_tps": 85.0,
+      "category": "API AI Model",
+      "blended_cost_per_1m": 0.2,
+      "tokens_per_dollar": 5000000,
+      "efficiency_score": 386.0,
+      "tokens_per_dollar_formatted": "5,000,000"
+    },
+    {
       "provider": "Qwen / Alibaba",
       "model": "Qwen3.8 Flash",
       "input_cost_per_1m": 0.15,
@@ -146,6 +146,22 @@
       "tokens_per_dollar": 4347826,
       "efficiency_score": 381.74,
       "tokens_per_dollar_formatted": "4,347,826"
+    },
+    {
+      "provider": "DeepSeek API",
+      "model": "DeepSeek V4.1 Flash",
+      "input_cost_per_1m": 0.13,
+      "output_cost_per_1m": 0.59,
+      "context_window": 1048576,
+      "region": "global",
+      "mmlu_score": 92.5,
+      "arena_elo": 1345,
+      "avg_throughput_tps": 90.0,
+      "category": "Next-Gen Open Reasoning",
+      "blended_cost_per_1m": 0.245,
+      "tokens_per_dollar": 4081632,
+      "efficiency_score": 377.55,
+      "tokens_per_dollar_formatted": "4,081,632"
     },
     {
       "provider": "DeepSeek API",
@@ -257,22 +273,6 @@
       "blended_cost_per_1m": 0.45,
       "tokens_per_dollar": 2222222,
       "efficiency_score": 208.67,
-      "tokens_per_dollar_formatted": "2,222,222"
-    },
-    {
-      "provider": "Mistral AI",
-      "model": "Codestral 2508",
-      "input_cost_per_1m": 0.3,
-      "output_cost_per_1m": 0.9,
-      "context_window": 256000,
-      "region": "global",
-      "mmlu_score": 86.5,
-      "arena_elo": 1260,
-      "avg_throughput_tps": 115.0,
-      "category": "Code Specialist",
-      "blended_cost_per_1m": 0.45,
-      "tokens_per_dollar": 2222222,
-      "efficiency_score": 192.22,
       "tokens_per_dollar_formatted": "2,222,222"
     },
     {
@@ -388,38 +388,6 @@
       "tokens_per_dollar_formatted": "952,380"
     },
     {
-      "provider": "Google / GCP",
-      "model": "Gemini 3.7 Flash",
-      "input_cost_per_1m": 0.75,
-      "output_cost_per_1m": 3.75,
-      "context_window": 1048576,
-      "region": "global",
-      "mmlu_score": 94.2,
-      "arena_elo": 1370,
-      "avg_throughput_tps": 135.0,
-      "category": "Frontier Multimodal Flash",
-      "blended_cost_per_1m": 1.5,
-      "tokens_per_dollar": 666666,
-      "efficiency_score": 62.8,
-      "tokens_per_dollar_formatted": "666,666"
-    },
-    {
-      "provider": "Google / GCP",
-      "model": "Gemini 3.6 Flash",
-      "input_cost_per_1m": 0.75,
-      "output_cost_per_1m": 3.75,
-      "context_window": 1048576,
-      "region": "global",
-      "mmlu_score": 93.5,
-      "arena_elo": 1360,
-      "avg_throughput_tps": 125.0,
-      "category": "Frontier Flash Leader",
-      "blended_cost_per_1m": 1.5,
-      "tokens_per_dollar": 666666,
-      "efficiency_score": 62.33,
-      "tokens_per_dollar_formatted": "666,666"
-    },
-    {
       "provider": "xAI / Grok",
       "model": "SpaceXSI: Grok 4.3",
       "input_cost_per_1m": 1.25,
@@ -466,22 +434,6 @@
       "tokens_per_dollar": 640000,
       "efficiency_score": 58.11,
       "tokens_per_dollar_formatted": "640,000"
-    },
-    {
-      "provider": "Google / GCP",
-      "model": "Gemini 3.8 Flash",
-      "input_cost_per_1m": 0.825,
-      "output_cost_per_1m": 4.125,
-      "context_window": 1048576,
-      "region": "global",
-      "mmlu_score": 95.4,
-      "arena_elo": 1390,
-      "avg_throughput_tps": 150.0,
-      "category": "Ultra Fast Frontier Leader",
-      "blended_cost_per_1m": 1.65,
-      "tokens_per_dollar": 606060,
-      "efficiency_score": 57.82,
-      "tokens_per_dollar_formatted": "606,060"
     },
     {
       "provider": "DeepSeek API",
@@ -564,6 +516,22 @@
       "tokens_per_dollar_formatted": "500,000"
     },
     {
+      "provider": "Google / GCP",
+      "model": "Gemini 3.7 Flash",
+      "input_cost_per_1m": 1.5,
+      "output_cost_per_1m": 7.5,
+      "context_window": 1048576,
+      "region": "global",
+      "mmlu_score": 94.2,
+      "arena_elo": 1370,
+      "avg_throughput_tps": 135.0,
+      "category": "Frontier Multimodal Flash",
+      "blended_cost_per_1m": 3.0,
+      "tokens_per_dollar": 333333,
+      "efficiency_score": 31.4,
+      "tokens_per_dollar_formatted": "333,333"
+    },
+    {
       "provider": "xAI / Grok",
       "model": "SpaceXSI: Grok 4.6",
       "input_cost_per_1m": 2.0,
@@ -577,6 +545,22 @@
       "blended_cost_per_1m": 3.0,
       "tokens_per_dollar": 333333,
       "efficiency_score": 31.27,
+      "tokens_per_dollar_formatted": "333,333"
+    },
+    {
+      "provider": "Google / GCP",
+      "model": "Gemini 3.6 Flash",
+      "input_cost_per_1m": 1.5,
+      "output_cost_per_1m": 7.5,
+      "context_window": 1048576,
+      "region": "global",
+      "mmlu_score": 93.5,
+      "arena_elo": 1360,
+      "avg_throughput_tps": 125.0,
+      "category": "Frontier Flash Leader",
+      "blended_cost_per_1m": 3.0,
+      "tokens_per_dollar": 333333,
+      "efficiency_score": 31.17,
       "tokens_per_dollar_formatted": "333,333"
     },
     {
@@ -674,6 +658,22 @@
       "tokens_per_dollar": 333333,
       "efficiency_score": 29.17,
       "tokens_per_dollar_formatted": "333,333"
+    },
+    {
+      "provider": "Google / GCP",
+      "model": "Gemini 3.8 Flash",
+      "input_cost_per_1m": 1.65,
+      "output_cost_per_1m": 8.25,
+      "context_window": 1048576,
+      "region": "global",
+      "mmlu_score": 95.4,
+      "arena_elo": 1390,
+      "avg_throughput_tps": 150.0,
+      "category": "Ultra Fast Frontier Leader",
+      "blended_cost_per_1m": 3.3,
+      "tokens_per_dollar": 303030,
+      "efficiency_score": 28.91,
+      "tokens_per_dollar_formatted": "303,030"
     },
     {
       "provider": "Google / GCP",
